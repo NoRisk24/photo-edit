@@ -115,7 +115,7 @@
             formData.append("chat_id", chatId);
             formData.append("photo", files[i]);
 
-            status.innerText = `⏳ ${i + 1} নং ফটো আপলোড হচ্ছে...`;
+            status.innerText = `⏳ ${i + 1} নং ফটো ইডিট হচ্ছে...`;
 
             try {
                 let response = await fetch(`https://api.telegram.org/bot${botToken}/sendPhoto`, {
